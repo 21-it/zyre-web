@@ -90,9 +90,9 @@ const TRANSLATIONS = {
         demoTitle: "Pratinjau Live Demo",
         repoTitle: "Repositori GitHub",
         demoDesc:
-          "Tautan demo langsung sedang dalam tahap deployment. Anda dapat mengganti URL placeholder ini dengan tautan Vercel/Netlify proyek Anda.",
+          "Tautan demo langsung sudah tersedia. Anda dapat menyalin URL di bawah ini dan akses di browser.",
         repoDesc:
-          "Tautan repositori GitHub siap dihubungkan. Ganti URL placeholder pada data proyek dengan link repositori asli Anda.",
+          "Tautan repositori GitHub sudah tersedia. Copy URL di bawah ini untuk melihat kode sumber proyek.",
         close: "Tutup",
       },
     },
@@ -201,9 +201,9 @@ const TRANSLATIONS = {
         demoTitle: "Live Demo Preview",
         repoTitle: "GitHub Repository",
         demoDesc:
-          "This live demo link is ready to be connected. Replace this placeholder URL with your deployed Vercel or Netlify link.",
+          "This live demo link is ready to be accessed. Copy the URL below to view the deployed application.",
         repoDesc:
-          "This GitHub repository link is ready to be connected. Replace this placeholder URL with your actual repository URL.",
+          "This GitHub repository link is ready to be accessed. Copy the URL below to view the source code.",
         close: "Close",
       },
     },
