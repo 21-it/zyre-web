@@ -345,7 +345,7 @@ const SOCIAL_LINKS = [
   },
   {
     name: "Email",
-    handle: "zyre.dev@example.com",
+    handle: "sselasa170@gmail.com",
     url: "mailto:sselasa170@gmail.com",
     icon: Mail,
     isEmail: true,
