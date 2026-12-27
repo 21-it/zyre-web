@@ -1,10 +1,10 @@
 import React from "react";
 import ReactDOM from "react-dom/client";
-import ZyrePortfolio from "./zyre_portfolio_website";
+import App from "./zyre_portfolio_website_v2_0";
 import "./index.css";
 
 ReactDOM.createRoot(document.getElementById("root")!).render(
   <React.StrictMode>
-    <ZyrePortfolio />
+    <App />
   </React.StrictMode>,
 );
