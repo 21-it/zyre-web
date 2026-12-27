@@ -140,7 +140,7 @@ const PROJECTS: ProjectItem[] = [
     role: { id: "Solo Developer", en: "Solo Developer" },
     category: "F&B",
     techStack: ["HTML", "CSS", "JavaScript", "Responsive Design"],
-    thumbnailUrl: "/public/images/teras-nyemil-umami.webp",
+    thumbnailUrl: "/images/teras-nyemil-umami.webp",
     thumbnailAlt: {
       id: "Thumbnail untuk Teras Nyemil Umami",
       en: "Thumbnail for Teras Nyemil Umami",
@@ -158,7 +158,7 @@ const PROJECTS: ProjectItem[] = [
     role: { id: "Solo Developer", en: "Solo Developer" },
     category: "Service/SaaS",
     techStack: ["HTML", "CSS", "JavaScript", "Responsive Design"],
-    thumbnailUrl: "/public/images/pesta-in.webp",
+    thumbnailUrl: "/images/pesta-in.webp",
     thumbnailAlt: {
       id: "Thumbnail untuk Pesta.in",
       en: "Thumbnail for Pesta.in",
@@ -176,7 +176,7 @@ const PROJECTS: ProjectItem[] = [
     role: { id: "Solo Developer", en: "Solo Developer" },
     category: "Environment/Social",
     techStack: ["HTML", "CSS", "JavaScript", "Responsive Design"],
-    thumbnailUrl: "/public/images/pilah-jemput-buktikan.webp",
+    thumbnailUrl: "/images/pilah-jemput-buktikan.webp",
     thumbnailAlt: {
       id: "Thumbnail untuk Pilah, Jemput, Buktikan",
       en: "Thumbnail for Pilah, Jemput, Buktikan",
