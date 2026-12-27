@@ -4,6 +4,21 @@
 @tailwind utilities;
 
 @layer base {
+  :root {
+    --bg-primary: #0d1117;
+    --bg-surface: #161b22;
+    --border-subtle: #30363d;
+    --text-primary: #e6edf3;
+    --text-muted: #8b949e;
+    --accent-primary: #39d353;
+    --text-on-accent: #0d1117;
+    --status-error: #f85149;
+    --status-warning: #d29922;
+    --status-info: #58a6ff;
+    --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+    --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+  }
+
   html {
     scroll-behavior: smooth;
     background-color: #0d1117;
