@@ -799,7 +799,7 @@ async function submitToWeb3Forms(
     return { status: "bot_blocked" };
   }
 
-  const accessKey = getEnvVar("VITE_WEB3FORMS_ACCESS_KEY");
+  const accessKey = import.meta.env.VITE_WEB3FORMS_ACCESS_KEY ?? "";
   if (!accessKey) {
     return { status: "missing_key" };
   }
